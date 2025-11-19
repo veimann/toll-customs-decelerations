@@ -29,6 +29,7 @@
       "type": "Netthandel",
       "merchant": "Amazon UK",
       "trackingNumber": "UPS123456789",
+      "originCountry": "Storbritannia",
       "items": [
         {
           "description": "Hodetelefoner",
@@ -50,7 +51,7 @@
         {
           "description": "Brus",
           "quantity": 15,
-          "unit": "liters",
+                     "unit": "liters",
           "dutyStatus": "Duty-free",
           "notes": "No sugar quota applies"
         }
