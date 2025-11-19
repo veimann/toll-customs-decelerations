@@ -51,12 +51,12 @@
           "description": "Brus",
           "quantity": 15,
           "unit": "liters",
-          "dutyStatus": "Sugar tax applied",
-          "taxAmount": 48.00
+          "dutyStatus": "Duty-free",
+          "notes": "No sugar quota applies"
         }
       ],
       "status": "Completed",
-      "totalTaxes": 48.00
+      "totalTaxes": 0
     },
     {
       "id": "DEC-2023-1222",
