@@ -1,0 +1,81 @@
+{
+  "personId": "12345678901",
+  "declarations": [
+    {
+      "id": "DEC-2024-1123",
+      "date": "2024-11-23",
+      "type": "Reisegods",
+      "originCountry": "Spania",
+      "items": [
+        {
+          "description": "Vin",
+          "quantity": 3,
+          "unit": "bottles",
+          "dutyStatus": "Within quota"
+        },
+        {
+          "description": "Parfyme",
+          "quantity": 1,
+          "unit": "bottle",
+          "dutyStatus": "No duty"
+        }
+      ],
+      "status": "Completed",
+      "totalTaxes": 0
+    },
+    {
+      "id": "DEC-2024-0901",
+      "date": "2024-09-01",
+      "type": "Netthandel",
+      "merchant": "Amazon UK",
+      "trackingNumber": "UPS123456789",
+      "items": [
+        {
+          "description": "Hodetelefoner",
+          "valueNOK": 1299,
+          "dutyRate": 0,
+          "vatRate": 25,
+          "vatPaid": 324.75
+        }
+      ],
+      "status": "Completed",
+      "totalTaxes": 324.75
+    },
+    {
+      "id": "DEC-2024-0415",
+      "date": "2024-04-15",
+      "type": "Grensehandel",
+      "originCountry": "Sverige",
+      "items": [
+        {
+          "description": "Brus",
+          "quantity": 15,
+          "unit": "liters",
+          "dutyStatus": "Sugar tax applied",
+          "taxAmount": 48.00
+        }
+      ],
+      "status": "Completed",
+      "totalTaxes": 48.00
+    },
+    {
+      "id": "DEC-2023-1222",
+      "date": "2023-12-22",
+      "type": "Gaveforsendelse",
+      "originCountry": "USA",
+      "items": [
+        {
+          "description": "Julegave (klokke)",
+          "valueNOK": 1800,
+          "exceedsGiftLimit": true,
+          "duties": {
+            "toll": 0,
+            "mva": 450
+          }
+        }
+      ],
+      "status": "Completed",
+      "totalTaxes": 450
+    }
+  ]
+}
