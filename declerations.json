@@ -43,23 +43,6 @@
       "totalTaxes": 324.75
     },
     {
-      "id": "DEC-2024-0415",
-      "date": "2024-04-15",
-      "type": "Grensehandel",
-      "originCountry": "Sverige",
-      "items": [
-        {
-          "description": "Brus",
-          "quantity": 15,
-                     "unit": "liters",
-          "dutyStatus": "Duty-free",
-          "notes": "No sugar quota applies"
-        }
-      ],
-      "status": "Completed",
-      "totalTaxes": 0
-    },
-    {
       "id": "DEC-2023-1222",
       "date": "2023-12-22",
       "type": "Gaveforsendelse",
